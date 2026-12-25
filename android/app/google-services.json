@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696157278811",
+    "project_id": "bizmind-ai-ad303",
+    "storage_bucket": "bizmind-ai-ad303.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696157278811:android:ab144723316fd923e9a57e",
+        "android_client_info": {
+          "package_name": "com.example.bizmind_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNjXctyhTYPw_SvBkr_2MYof9tLdof5vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
